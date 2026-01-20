@@ -15,7 +15,7 @@ const steps = [
         icon: Search,
         title: "Analyse & Conseil",
         description: "Nous échangeons sur vos objectifs pour définir une stratégie numérique sur mesure.",
-        color: "blue"
+        color: "#0a75c0ff"
     },
     {
         icon: Palette,
@@ -39,7 +39,7 @@ const steps = [
         icon: Send,
         title: "Déploiement",
         description: "Mise en production, accompagnement et suivi pour assurer le succès de votre projet.",
-        color: "blue"
+        color: "#0a75c0ff"
     }
 ];
 
@@ -72,11 +72,11 @@ const Process = () => {
         >
             <div className="max-w-7xl mx-auto">
                 <div className={`text-center mb-20 space-y-4 ${isVisible ? 'animate-fade-up' : 'opacity-0'}`}>
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-blue-700 font-bold text-sm tracking-widest uppercase mb-4">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-[#0a75c0ff] font-bold text-sm tracking-widest uppercase mb-4">
                         Méthodologie
                     </div>
                     <h2 className="text-4xl md:text-5xl font-black text-slate-900 leading-tight">
-                        Notre processus de <span className="text-blue-700">Création</span>
+                        Notre processus de <span className="text-[#0a75c0ff]">Création</span>
                     </h2>
                     <p className="text-lg text-slate-600 max-w-2xl mx-auto">
                         De la conception à la réalisation, nous suivons une approche structurée pour garantir l&apos;excellence technique et fonctionnelle.

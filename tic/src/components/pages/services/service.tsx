@@ -6,7 +6,6 @@ import {
     TrendingUp,
     Palette,
     Printer,
-    ChevronRight,
     Cpu,
     Camera as CameraIcon
 } from 'lucide-react';
@@ -39,16 +38,16 @@ const ServiceCard = ({ icon: Icon, title, description, items, colorClass, index,
             <div className="space-y-3 mb-8">
                 {items.map((item: string, idx: number) => (
                     <div key={idx} className="flex items-center gap-3 text-sm text-slate-700 font-medium">
-                        <div className="w-1.5 h-1.5 rounded-full bg-blue-500"></div>
+                        <div className="w-1.5 h-1.5 rounded-full bg-[#0a75c0ff]"></div>
                         {item}
                     </div>
                 ))}
             </div>
         )}
 
-        <button className="flex items-center gap-2 text-blue-600 font-bold group/btn hover:gap-3 transition-all">
+        {/*<button className="flex items-center gap-2 text-blue-600 font-bold group/btn hover:gap-3 transition-all">
             En savoir plus <ChevronRight className="w-4 h-4" />
-        </button>
+        </button>*/}
     </div>
 );
 
@@ -152,7 +151,7 @@ const Services = () => {
             <div className="max-w-7xl mx-auto">
                 <div className={`text-center mb-16 space-y-4 ${isVisible ? 'animate-fade-up' : 'opacity-0'}`}>
                     <h2 className="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">
-                        Nos <span className="text-blue-600">Expertises</span>
+                        Nos <span className="text-[#0a75c0ff]">Expertises</span>
                     </h2>
                     <p className="text-xl text-slate-600 max-w-2xl mx-auto">
                         MindSet TIC est votre partenaire digital à 360° pour transformer vos idées en réalité numérique.
@@ -165,7 +164,7 @@ const Services = () => {
                     ))}
                 </div>
 
-                <div className="mt-20 p-12 bg-blue-900 rounded-[3rem] text-center text-white relative overflow-hidden group shadow-2xl">
+                <div className="mt-20 p-12 bg-[#FF6A2D] rounded-[3rem] text-center text-white relative overflow-hidden group shadow-2xl">
                     <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-600/20 to-transparent"></div>
                     <div className="relative z-10 space-y-6">
                         <h3 className="text-3xl font-bold">Passez au digital, contactez-nous !</h3>

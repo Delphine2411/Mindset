@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 const Navbar = () => {
@@ -69,7 +70,7 @@ const Navbar = () => {
                 <div className="flex justify-between items-center">
                     {/* Logo */}
                     <Link href="/" className="flex items-center space-x-2 group cursor-pointer">
-                        <img src="/logo.png" alt="logo" className='w-60' />
+                        <Image src="/logo.png" alt="logo" width={240} height={60} className='w-60 h-auto' priority />
                     </Link>
 
                     {/* Desktop Menu */}
@@ -91,7 +92,7 @@ const Navbar = () => {
                         ))}
                         <Link
                             href="/contact"
-                            className="ml-4 px-6 py-2 bg-blue-700 text-white rounded-xl text-sm font-bold hover:bg-blue-700 shadow-lg shadow-blue-500/20 transition-all hover:-translate-y-1 active:translate-y-0"
+                            className="ml-4 px-6 py-2 bg-[#FF6A2D] text-white rounded-xl text-sm font-bold hover:bg-blue-700 shadow-lg shadow-blue-500/20 transition-all hover:-translate-y-1 active:translate-y-0"
                         >
                             Démarrer →
                         </Link>
@@ -120,7 +121,7 @@ const Navbar = () => {
                                 key={link.name}
                                 href={link.href}
                                 onClick={() => setMobileMenuOpen(false)}
-                                className={`px-6 py-4 rounded-2xl text-xl font-bold transition-all flex justify-between items-center group ${isLinkActive(link) ? 'bg-blue-50 text-blue-600' : 'text-slate-800 hover:bg-slate-50'
+                                className={`px-6 py-4 rounded-2xl text-xl font-bold transition-all flex justify-between items-center group ${isLinkActive(link) ? 'bg-[#0a75c0ff]/10 text-[#0a75c0ff]' : 'text-slate-800 hover:bg-slate-50'
                                     }`}
                             >
                                 {link.name}
@@ -132,7 +133,7 @@ const Navbar = () => {
                         <Link
                             href="/contact"
                             onClick={() => setMobileMenuOpen(false)}
-                            className="w-full block py-4 bg-blue-600 text-white text-center rounded-2xl font-bold text-lg shadow-xl shadow-blue-600/20 active:scale-95 transition-all"
+                            className="w-full block py-4 bg-[#0a75c0ff] text-white text-center rounded-2xl font-bold text-lg shadow-xl shadow-blue-600/20 active:scale-95 transition-all"
                         >
                             Parlons de votre projet
                         </Link>

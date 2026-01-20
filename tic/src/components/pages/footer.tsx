@@ -1,7 +1,8 @@
 "use client";
 
 import React from 'react';
-import { Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram, ArrowUp } from 'lucide-react';
+import Image from 'next/image';
+import { Mail, Phone, MapPin, ArrowUp } from 'lucide-react';
 
 const Footer = () => {
 
@@ -16,18 +17,18 @@ const Footer = () => {
                     {/* Brand Section */}
                     <div className="space-y-6">
                         <div className="flex items-center space-x-2">
-                            <img src="/logoblanc.png" alt="" />
+                            <Image src="/logoblanc.png" alt="Mindset TIC Logo" width={150} height={40} className="w-auto h-10" />
                         </div>
                         <p className="text-slate-400 max-w-xs mx-auto md:mx-0">
                             &quot;L&apos;innovation digitale au service de votre performance.&quot;
                         </p>
-                        <div className="flex space-x-4">
+                        {/* <div className="flex space-x-4">
                             {[Facebook, Twitter, Linkedin, Instagram].map((Icon, i) => (
                                 <a key={i} href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1">
                                     <Icon size={18} />
                                 </a>
                             ))}
-                        </div>
+                        </div>*/}
                     </div>
 
                     {/* Quick Links */}
@@ -93,7 +94,7 @@ const Footer = () => {
                     </p>
                     <button
                         onClick={scrollToTop}
-                        className="p-3 bg-blue-700 text-white rounded-full hover:bg-blue-700 shadow-lg hover:shadow-blue-500/20 transition-all active:scale-95 group"
+                        className="p-3 bg-[#0a75c0ff] text-white rounded-full hover:bg-[#0a75c0ff] shadow-lg hover:shadow-blue-500/20 transition-all active:scale-95 group"
                     >
                         <ArrowUp size={20} className="group-hover:-translate-y-1 transition-transform" />
                     </button>

@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Image from 'next/image';
 import {
     Briefcase,
     Users,
@@ -71,7 +72,7 @@ const About = () => {
         {
             name: "Soulemane TAKPARA",
             role: "Développeur backend",
-            image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&h=200&auto=format&fit=crop",
+            image: "/soule.jpeg",
             bio: "Développeur backend, passionné par l'innovation sociale.",
             social: { linkedin: "#" }
         },
@@ -132,9 +133,9 @@ const About = () => {
                                     <Globe size={16} /> Notre Histoire
                                 </div>
                                 <h1 className="text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.05]">
-                                    L&apos;innovation comme <span className="text-blue-700">ADN</span>, la qualité comme <span className="text-slate-400">Standard</span>
+                                    L&apos;innovation comme <span className="text-[#0a75c0ff]">ADN</span>, la qualité comme <span className="text-slate-400">Standard</span>
                                 </h1>
-                                <p className="text-xl text-slate-600 leading-relaxed max-w-xl">
+                                <p className="text-xl text-gray-500 leading-relaxed max-w-xl">
                                     MindSet TIC est née de la volonté d&apos;accompagner les acteurs locaux dans leur transition numérique.
                                     Nous transformons des idées complexes en solutions digitales intuitives.
                                 </p>
@@ -144,12 +145,14 @@ const About = () => {
                             <div className="flex items-center gap-6 p-6 bg-slate-900 rounded-[2.5rem] text-white shadow-2xl relative overflow-hidden group">
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-blue-700/20 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-blue-700/40 transition-colors shrink-0"></div>
                                 <div className="relative w-20 h-20 flex-shrink-0">
-                                    <img
+                                    <Image
                                         src="/franck.jpeg"
+                                        width={80}
+                                        height={80}
                                         className="w-full h-full object-cover rounded-2xl border-2 border-white/20"
                                         alt="Frank Tinongbe"
                                     />
-                                    <div className="absolute -bottom-1 -right-1 bg-blue-700 p-1.5 rounded-lg border-2 border-slate-900">
+                                    <div className="absolute -bottom-1 -right-1 bg-[#0a75c0ff] p-1.5 rounded-lg border-2 border-slate-900">
                                         <CheckCircle2 size={12} />
                                     </div>
                                 </div>
@@ -168,13 +171,13 @@ const About = () => {
 
                         <div className="relative animate-fade-in-right">
                             <div className="relative z-10 rounded-[4rem] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.2)] border-8 border-white group bg-slate-100">
-                                <img src="/equi.png" alt="MindSet Team" className="w-full h-auto object-cover transform transition-transform duration-1000 group-hover:scale-105" />
+                                <Image src="/equi.png" alt="MindSet Team" width={600} height={400} className="w-full h-auto object-cover transform transition-transform duration-1000 group-hover:scale-105" />
 
                                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
                             </div>
                             <div className="grid sm:grid-cols-2 gap-8 pt-4 lg:pt-15">
                                 <div className="flex items-start gap-4 p-4 rounded-3xl hover:bg-slate-50 transition-all group">
-                                    <div className="p-3 bg-blue-700 rounded-2xl text-white group-hover:scale-110 transition-transform">
+                                    <div className="p-3 bg-[#0a75c0ff] rounded-2xl text-white group-hover:scale-110 transition-transform">
                                         <Users className="w-6 h-6" />
                                     </div>
                                     <div>
@@ -194,12 +197,12 @@ const About = () => {
                             </div>
 
                             {/* Decorative background gradients */}
-                            <div className="absolute -top-12 -right-12 w-64 h-64 bg-blue-700/5 rounded-full blur-3xl animate-pulse"></div>
-                            <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-indigo-700/5 rounded-full blur-3xl animate-pulse"></div>
+                            <div className="absolute -top-12 -right-12 w-64 h-64 bg-[#0a75c0ff]/5 rounded-full blur-3xl animate-pulse"></div>
+                            <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#0a75c0ff]/5 rounded-full blur-3xl animate-pulse"></div>
 
                             {/* Stat Badge flottant */}
                             <div className="absolute -top-8 right-8 bg-white p-6 rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-slate-50 flex items-center gap-5 animate-bounce-slow z-20 scale-90 md:scale-100">
-                                <div className="w-14 h-14 bg-blue-700 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-blue-700/20">
+                                <div className="w-14 h-14 bg-[#0a75c0ff] rounded-2xl flex items-center justify-center text-white shadow-lg shadow-[#0a75c0ff]/20">
                                     <Trophy size={28} />
                                 </div>
                                 <div>
@@ -251,7 +254,7 @@ const About = () => {
             <section ref={teamRef} className="py-24 px-4 lg:px-10 bg-slate-50">
                 <div className="max-w-7xl mx-auto">
                     <div className={`text-center mb-16 space-y-4 ${teamVisible ? 'animate-fade-up' : 'opacity-0'}`}>
-                        <h2 className="text-4xl font-bold text-slate-900">Notre <span className="text-blue-700">Équipe</span></h2>
+                        <h2 className="text-4xl font-bold text-slate-900">Notre <span className="text-[#0a75c0ff]">Équipe</span></h2>
                         <p className="text-lg text-slate-600 max-w-2xl mx-auto">
                             Une synergie de talents passionnés et engagés pour la réussite de vos projets numériques.
                         </p>
@@ -266,18 +269,20 @@ const About = () => {
                             >
                                 <div className="flex flex-col items-center text-center space-y-6">
                                     <div className="relative">
-                                        <img
+                                        <Image
                                             src={member.image}
                                             alt={member.name}
+                                            width={128}
+                                            height={128}
                                             className="w-32 h-32 rounded-3xl object-cover shadow-lg group-hover:scale-105 transition-transform duration-500"
                                         />
-                                        <div className="absolute -bottom-2 -right-2 bg-blue-700 text-white p-2 rounded-xl">
+                                        <div className="absolute -bottom-2 -right-2 bg-[#0a75c0ff] text-white p-2 rounded-xl">
                                             <CheckCircle2 size={16} />
                                         </div>
                                     </div>
                                     <div className="space-y-2">
                                         <h3 className="text-2xl font-bold text-slate-900">{member.name}</h3>
-                                        <p className="text-blue-700 font-bold uppercase tracking-widest text-xs">{member.role}</p>
+                                        <p className="text-[#0a75c0ff] font-bold uppercase tracking-widest text-xs">{member.role}</p>
                                     </div>
                                     <p className="text-slate-600 text-sm leading-relaxed">
                                         {member.bio}
@@ -306,13 +311,13 @@ const About = () => {
                 <div className="max-w-7xl mx-auto">
                     <div className={`flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 ${achievementsVisible ? 'animate-fade-up' : 'opacity-0'}`}>
                         <div className="space-y-4">
-                            <h2 className="text-4xl font-bold text-slate-900">Nos <span className="text-blue-700">Réalisations</span></h2>
+                            <h2 className="text-4xl font-bold text-slate-900">Nos <span className="text-[#0a75c0ff]">Réalisations</span></h2>
                             <p className="text-lg text-slate-600 max-w-xl">
                                 Découvrez comment nous transformons les défis technologiques en solutions concrètes et performantes.
                             </p>
                         </div>
                         <div className="p-4 bg-blue-50 rounded-2xl border border-blue-100 flex items-center gap-4">
-                            <div className="p-3 bg-blue-700 text-white rounded-xl">
+                            <div className="p-3 bg-[#0a75c0ff] text-white rounded-xl">
                                 <Trophy size={20} />
                             </div>
                             <div>

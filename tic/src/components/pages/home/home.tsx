@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { ChevronRight, Smartphone, Sparkles, Globe, Code } from 'lucide-react';
 import Navbar from '../navbar';
 import Services from '../services/service';
@@ -76,7 +77,7 @@ const FloatingLogo: React.FC<FloatingLogoProps> = ({ onComplete }) => {
             ctx.globalAlpha = opacity;
 
             // Dessin de la feuille
-            ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
+            ctx.fillStyle = '#00FF00';
             ctx.strokeStyle = '#3b82f6';
             ctx.lineWidth = 3;
             ctx.shadowColor = 'rgba(59, 130, 246, 0.5)';
@@ -135,9 +136,8 @@ const FloatingLogo: React.FC<FloatingLogoProps> = ({ onComplete }) => {
             <canvas ref={canvasRef} className="absolute inset-0" />
             <div className="relative z-10 text-center" style={{ opacity: fadeOut ? 0 : 1, transition: 'opacity 0.5s' }}>
                 <div className="text-6xl font-bold text-white mb-4 tracking-wider">
-                    <img src="/logo.png" alt="" className='w-full' />
+                    <Image src="/logo.png" alt="Mindset TIC Logo" width={400} height={100} className='w-full h-auto' priority />
                 </div>
-                <p className="text-xl text-blue-200 italic">« L’innovation digitale au service de votre performance. »</p>
             </div>
         </div>
     );
@@ -153,7 +153,7 @@ const TechSchema = () => {
             <svg className="absolute inset-0 w-full h-full opacity-40 pointer-events-none" viewBox="0 0 400 400">
                 <defs>
                     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stopColor="#3b82f6" stopOpacity="0" />
+                        <stop offset="0%" stopColor="#0c69f3ff" stopOpacity="0" />
                         <stop offset="50%" stopColor="#3b82f6" stopOpacity="1" />
                         <stop offset="100%" stopColor="#3b82f6" stopOpacity="0" />
                     </linearGradient>
@@ -271,22 +271,22 @@ const Portfolio = () => {
             {/* Hero Section */}
             <section id="accueil" className="pt-32 pb-20 lg:px-10 px-4 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white mx-auto ">
                 <div className="max-w-7xl mx-auto">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-blue-300 font-bold text-sm tracking-widest uppercase animate-fade-up">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[#00FF00] font-bold text-sm tracking-widest uppercase animate-fade-up">
                         <Sparkles size={16} /> Innovation & Qualité
                     </div>
                     <div className="grid md:grid-cols-2 gap-12 items-center">
                         <div className="space-y-6">
                             <h1 className="text-5xl md:text-6xl font-bold leading-tight animate-fade-up" style={{ animationDelay: '0.1s' }}>
-                                Transformez votre <span className="text-blue-400">vision digitale</span> en réalité
+                                Transformez votre <span className="text-[#0a75c0ff]">vision digitale</span> en réalité
                             </h1>
-                            <p className="text-xl text-blue-100 animate-fade-up" style={{ animationDelay: '0.2s' }}>
+                            <h2 className="text-xl text-blue-100 animate-fade-up" style={{ animationDelay: '0.2s' }}>
                                 Expertise en développement web, mobile et accompagnement numérique pour votre réussite
-                            </p>
+                            </h2>
                             <div className="flex flex-wrap gap-4 animate-fade-up" style={{ animationDelay: '0.3s' }}>
-                                <a href="#services" className="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 flex items-center gap-2">
+                                <a href="#services" className="bg-[#FF6A2D] hover:bg-blue-700 px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 flex items-center gap-2">
                                     Nos services <ChevronRight className="w-5 h-5" />
                                 </a>
-                                <a href="/contact" className="border-2 border-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-lg font-semibold transition-all">
+                                <a href="/contact" className="border-2 border-[#00FF00] hover:bg-[#00FF00] hover:text-blue-900 text-[#00FF00] px-8 py-3 rounded-lg font-semibold transition-all">
                                     Contactez-nous
                                 </a>
                             </div>
